@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=76e033&center=true&vCenter=true&width=700&lines=Meta+AI+Auto+OTP+%7C+Mr-SxR;Speciality+%C3%97+Reliability" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=76e033&center=true&vCenter=true&width=700&lines=Meta+AI+Auto+OTP+%7C+ratuls;Speciality+%C3%97+Reliability" alt="Typing SVG" />
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Open Source](https://img.shields.io/badge/Open%20Source-✓-76e033?style=for-the-badge)
