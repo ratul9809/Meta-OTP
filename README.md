@@ -40,7 +40,7 @@
 ## ⚙️ Installation
 
 ```bash
-git clone https://github.com/Mr-SxR/Meta-Auto-OTP.git
+git clone https://github.com/ratul9809/Meta-OTP.git
 cd Meta-Auto-OTP
 pip install -r requirements.txt
 python main.py
